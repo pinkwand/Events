@@ -1,18 +1,14 @@
 name: Events Demo 1
-<<<<<<< HEAD
 on:
   pull_request:
     types:
       - opened
   workflow_dispatch:
-  push: 
+  push:
     branches:
       - master
-      # - 'dev-*'
-      # - 'feat/**'
-=======
-on: ...
->>>>>>> parent of 4ef8ef5 (added events)
+      - 'dev-*'
+      - 'feat/**'
 jobs:
   deploy:
     runs-on: ubuntu-latest
